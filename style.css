@@ -1,0 +1,446 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --gold: #c59d5f;
+    --dark: #2a2a2a;
+    --light: #f3f3f3;
+    --text: #777;
+    --footer: #222;
+}
+
+body{
+    font-family: 'Lato', sans-serif;
+    overflow-x: hidden;
+}
+
+.layout{
+    display: flex;
+}
+
+.lateral{
+    width: 260px;
+    height: 100vh;
+
+    background: var(--light);
+
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 30px 20px;
+}
+
+.perfil{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.perfil img{
+    width: 110px;
+    height: 110px;
+
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.perfil h2{
+    margin-top: 18px;
+
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+}
+
+.menu{
+    margin-top: 50px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    align-items: center;
+}
+
+.menu a{
+    text-decoration: none;
+    color: var(--dark);
+
+    font-size: 15px;
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.menu a:hover{
+    color: var(--gold);
+}
+
+.menu .ativo{
+    border-bottom: 2px solid black;
+    padding-bottom: 3px;
+}
+
+.newsletter{
+    margin-top: auto;
+    width: 100%;
+}
+
+.newsletter h3{
+    text-align: center;
+    margin-bottom: 12px;
+
+    font-size: 18px;
+}
+
+.campo-busca{
+    display: flex;
+
+    background: white;
+    border: 1px solid #ddd;
+}
+
+.campo-busca input{
+    width: 100%;
+
+    border: none;
+    outline: none;
+
+    padding: 12px;
+
+    font-family: 'Lato', sans-serif;
+}
+
+.campo-busca button{
+    width: 50px;
+
+    border: none;
+    background: white;
+
+    cursor: pointer;
+}
+
+.principal{
+    margin-left: 260px;
+    width: calc(100% - 260px);
+}
+
+.banner{
+    min-height: 100vh;
+
+    display: flex;
+}
+
+.banner-img{
+    width: 53%;
+    height: 100vh;
+}
+
+.banner-img img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.banner-texto{
+    width: 47%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 70px 55px;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.texto-fundo{
+    position: absolute;
+
+    top: 70px;
+    left: 40px;
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 95px;
+    font-weight: 700;
+
+    color: rgba(0,0,0,0.04);
+
+    white-space: nowrap;
+
+    z-index: 1;
+}
+
+.saudacao{
+    color: #999;
+
+    font-size: 15px;
+
+    margin-bottom: 10px;
+
+    position: relative;
+    z-index: 2;
+}
+
+.banner-texto h1{
+    font-family: 'Playfair Display', serif;
+
+    font-size: clamp(52px, 5vw, 80px);
+
+    line-height: 1.05;
+
+    max-width: 540px;
+
+    position: relative;
+    z-index: 2;
+}
+
+.banner-texto h1 span{
+    color: var(--gold);
+}
+
+.descricao{
+    margin-top: 28px;
+
+    max-width: 500px;
+
+    color: var(--text);
+
+    line-height: 2;
+
+    font-size: 16px;
+
+    position: relative;
+    z-index: 2;
+}
+
+.assinatura{
+    margin-top: 35px;
+
+    font-family: 'Dancing Script', cursive;
+    font-size: 52px;
+
+    position: relative;
+    z-index: 2;
+}
+
+.redes{
+    margin-top: 30px;
+
+    display: flex;
+    gap: 15px;
+
+    position: relative;
+    z-index: 2;
+}
+
+.redes a{
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+    background: #f2f2f2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+    color: black;
+
+    transition: .3s;
+}
+
+.redes a:hover{
+    background: var(--gold);
+    color: white;
+}
+
+.insta{
+    padding: 90px 40px;
+}
+
+.insta h2{
+    text-align: center;
+
+    margin-bottom: 45px;
+
+    font-size: 14px;
+    letter-spacing: 5px;
+}
+
+.insta-fotos{
+    display: flex;
+}
+
+.insta-fotos img{
+    width: 20%;
+    height: 220px;
+
+    object-fit: cover;
+
+    transition: .3s;
+}
+
+.insta-fotos img:hover{
+    opacity: .8;
+}
+
+footer{
+    background: var(--footer);
+
+    padding: 80px 50px;
+
+    color: white;
+}
+
+.rodape{
+    display: flex;
+    gap: 50px;
+}
+
+.coluna{
+    flex: 1;
+}
+
+.coluna h3{
+    margin-bottom: 30px;
+
+    font-size: 14px;
+    letter-spacing: 4px;
+}
+
+.fotos-grid{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.fotos-grid img{
+    width: 33.33%;
+    height: 90px;
+
+    object-fit: cover;
+}
+
+.coluna ul{
+    list-style: none;
+}
+
+.coluna ul li{
+    display: flex;
+    justify-content: space-between;
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid #444;
+
+    color: #aaa;
+}
+
+.contato{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contato p{
+    display: flex;
+    gap: 14px;
+
+    color: #aaa;
+
+    line-height: 1.7;
+}
+
+.contato i{
+    color: var(--gold);
+}
+
+@media(max-width: 1200px){
+
+    .banner-texto{
+        padding: 60px 40px;
+    }
+
+    .texto-fundo{
+        font-size: 75px;
+    }
+
+}
+
+@media(max-width: 1000px){
+
+    .layout{
+        flex-direction: column;
+    }
+
+    .lateral{
+        position: relative;
+
+        width: 100%;
+        height: auto;
+    }
+
+    .principal{
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .banner{
+        flex-direction: column;
+    }
+
+    .banner-img,
+    .banner-texto{
+        width: 100%;
+    }
+
+    .banner-img{
+        height: 70vh;
+    }
+
+    .insta-fotos{
+        flex-wrap: wrap;
+    }
+
+    .insta-fotos img{
+        width: 50%;
+    }
+
+    .rodape{
+        flex-direction: column;
+    }
+
+}
+
+@media(max-width: 700px){
+
+    .banner-texto h1{
+        font-size: 52px;
+    }
+
+    .texto-fundo{
+        font-size: 55px;
+        top: 80px;
+    }
+
+    .banner-texto{
+        padding: 50px 30px;
+    }
+
+    .insta-fotos img{
+        width: 100%;
+    }
+
+}
